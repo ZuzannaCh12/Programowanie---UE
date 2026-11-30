@@ -7,7 +7,10 @@ WORK_DURATION = 30
 
 def process_queue(consumer_id: str) -> None:
     init_db()
-    print(f"[Consumer {consumer_id}] Uruchomiono (SQLite). Oczekiwanie na zadania...")
+    print(
+        f"[Consumer {consumer_id}] "
+        f"Uruchomiono (SQLite). Oczekiwanie na zadania..."
+    )
 
     while True:
         job_id = None
@@ -16,7 +19,8 @@ def process_queue(consumer_id: str) -> None:
             cursor = conn.cursor()
 
             cursor.execute(
-                "SELECT id FROM jobs WHERE status = 'pending' ORDER BY created_at ASC LIMIT 1"
+                "SELECT id FROM jobs WHERE status = 'pending' "
+                "ORDER BY created_at ASC LIMIT 1"
             )
             row = cursor.fetchone()
 
@@ -30,7 +34,10 @@ def process_queue(consumer_id: str) -> None:
                 conn.commit()
 
         if job_id:
-            print(f"[Consumer {consumer_id}] Rozpoczęto zadanie {job_id} (30s)...")
+            print(
+                f"[Consumer {consumer_id}] "
+                f"Rozpoczęto zadanie {job_id} (30s)..."
+            )
             time.sleep(WORK_DURATION)
 
             with get_connection() as conn:

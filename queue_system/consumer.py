@@ -39,7 +39,10 @@ def process_queue(consumer_id: str) -> None:
                 writer.writerows(rows)
 
             job_id = job_to_do[0]
-            print(f"[Consumer {consumer_id}] Rozpoczęto zadanie {job_id} (30s)...")
+            print(
+                f"[Consumer {consumer_id}] "
+                f"Rozpoczęto zadanie {job_id} (30s)..."
+            )
             time.sleep(WORK_DURATION)
 
             with open(QUEUE_FILE, "r", newline="", encoding="utf-8") as f:
