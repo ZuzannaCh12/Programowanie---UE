@@ -5,11 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="717ce427-23f3-4726-ab20-b56f34b9baf3" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/api_app/data/links.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api_app/data/movies.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api_app/data/ratings.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api_app/data/tags.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api_app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/api_app/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api_app/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/api_app/models.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,7 +50,7 @@
     "Python.zad_8.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "python__api",
+    "git-widget-placeholder": "python__api__sqlite",
     "last_opened_file_path": "/Users/zuzanna/Programowanie---UE",
     "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
